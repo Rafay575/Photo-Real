@@ -17,7 +17,7 @@ export default function Service1() {
         <img className="float-right hidden md:block ml-7 mb-4" src={img1} />
         <br />
         <p className="p pf">
-          For US and other countries, we take passport photos for infants from 8 AM to 10 AM, and for adults from 8 AM to 3 PM, Monday to Friday. For Canadian passport photos, we only take photos for those aged 4 and above from 8 AM to 3 PM, Monday to Friday.
+          For US and other countries, we take passport photos for infants and adults from 8 AM to 5 PM, Monday to Friday. For Canadian passport photos, we only take photos for those aged 4 and above from 8 AM to 5 PM, Monday to Friday.
         </p>{" "}
         <br />
         {/* <p className="p pf font-[700] mb-[20px]">All the digital photos we are going to send with an extra cost after 3:30 PM on the same day</p> */}
@@ -87,8 +87,8 @@ export default function Service1() {
         <br />
         <p className="p underline pf">
           No appointment is required you can walk in. To take passport photos
-          please arrive before 3 PM (for Canadian passport photos, arrive before
-          2:30 PM)
+          please arrive before 5 PM (for Canadian passport photos, arrive before
+          4:30 PM)
         </p>
       </div>{" "}
       <br />
