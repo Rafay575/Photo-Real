@@ -63,7 +63,7 @@ export default function Address() {
           <p className="p  ">Brooklyn, NY 11201.</p>
         </div>
       </div>
-      <img src={img1} className="w-[100%] rounded-[15px]" />
+      {/* <img src={img1} className="w-[100%] rounded-[15px]" /> */}
       <div className="flex  my-[50px] justify-between">
         <div className="w-[100%] md:w-[50%]  ">
           <div className=" p-7 rounded-lg shadow-xl   duration-500 hover:scale-[1.02] cursor-pointer ">
